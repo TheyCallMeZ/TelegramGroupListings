@@ -8,7 +8,8 @@ The script uses Telethon to sign in as a **user**, not as a bot. It filters dial
 
 - Python 3.8 or newer
 - A Telegram account
-- Telegram API credentials (`api_id` and `api_hash`) from [my.telegram.org](https://my.telegram.org), stored in `credentials.json`
+- Telegram API credentials (`api_id` and `api_hash`) from [my.telegram.org](https://my.telegram.org),  stored in `credentials.json` 
+   - More Info Here: [API Documentation](https://core.telegram.org/api/obtaining_api_id)
 - A Telegram bot, created through [@BotFather](https://t.me/BotFather), if you want to send messages using the Bot API
 
 ## Getting started
